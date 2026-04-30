@@ -1,7 +1,5 @@
-@extends('layout.template')
-
+@extends('layouts.app')
 @section('title', $movie['judul'])
-
 @section('content')
 
 <div class="card mb-3">
@@ -21,5 +19,5 @@
       </div>
     </div>
   </div>
-    
+
 @endsection
