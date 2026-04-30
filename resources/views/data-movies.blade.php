@@ -1,7 +1,5 @@
-@extends('layout.template')
-
+@extends('layouts.app')
 @section('title', 'Data Movie')
-
 @section('content')
 
 <h1>Data-Movie</h1>
